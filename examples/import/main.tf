@@ -36,7 +36,7 @@ provider "idsec" {
 # Keep this block after the import: the module keeps resolving the resource names from it.
 module "cce_gcp_shared" {
   source          = "cyberark/cce-commons/gcp"
-  version         = "0.1.0"
+  version         = "0.1.1"
   project_id      = var.project_id
   organization_id = var.organization_id
 

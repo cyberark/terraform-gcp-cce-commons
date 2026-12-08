@@ -35,7 +35,7 @@ provider "idsec" {
 # Commons: create the SCA shared resources (custom role, service account, WIF pool and provider)
 module "cce_gcp_shared" {
   source          = "cyberark/cce-commons/gcp"
-  version         = "0.1.0"
+  version         = "0.1.1"
   project_id      = var.project_id
   organization_id = var.organization_id
 
@@ -47,7 +47,7 @@ module "cce_gcp_shared" {
 # Organization: bind the SCA custom role at organization scope and register SCA with CCE
 module "cce_gcp_organization" {
   source          = "cyberark/cce-organization/gcp"
-  version         = "0.1.0"
+  version         = "0.1.1"
   project_id      = var.project_id
   organization_id = var.organization_id
   sca = {
