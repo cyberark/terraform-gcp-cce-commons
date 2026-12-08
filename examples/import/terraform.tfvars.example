@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars and fill in your values.
+
+project_id      = "my-hub-project-id"
+organization_id = "723733199607"
+
+# The suffix of the existing SCA resources. Find it with:
+#   gcloud iam service-accounts list --project my-hub-project-id --filter="email~^sca-account-"
+#   gcloud iam workload-identity-pools list --project my-hub-project-id --location global --filter="name~sca-wif-pool-"
+sca_suffix = "0bc99323"

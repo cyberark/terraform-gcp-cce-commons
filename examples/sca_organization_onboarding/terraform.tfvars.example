@@ -1,0 +1,12 @@
+# Copy this file to terraform.tfvars and replace the values.
+
+# Google Cloud deployment project ID. The SCA service account and workload identity pool are created in this project.
+# Replace "<my-deployment-project-id>" with your own deployment project ID.
+project_id = "<my-deployment-project-id>"
+
+# Numeric Google Cloud organization ID. Find it with: gcloud organizations list
+# Replace "<organization-id>" with your own numeric organization ID.
+organization_id = "<organization-id>"
+
+# Optional. This example enables SCA by default (the module's own default is false).
+# sca = { enable = true }
